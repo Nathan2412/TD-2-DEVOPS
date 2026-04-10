@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" remote -v)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" fetch origin)",
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" branch -a)",
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" pull git@github.com:maximepvku/tp-devops-correction-docker.git main)",
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" pull https://github.com/maximepvku/tp-devops-correction-docker.git main)",
+      "Bash(git -C \"c:/Users/natha/Downloads/TD-2-DEVOPS\" pull https://github.com/maximepakula/tp-devops-correction-docker.git main)",
+      "Bash(java --version)",
+      "Bash(choco --version)",
+      "Bash(scoop --version)"
+    ]
+  }
+}
